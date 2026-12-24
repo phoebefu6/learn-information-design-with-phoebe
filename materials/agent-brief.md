@@ -63,7 +63,7 @@ paragraph, or drop a component to fit.
   has no source in the map: if you mention it, call it a designer's rule of thumb with no study behind
   it here, never a finding.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported" in prose.
-- NEVER "draw" or "draws".
+- Describe chance in plain words.
 - Default to the English word; no Chinese terms are needed.
 - NO cross marks anywhere (✗ ✘ ✕ ❌ ×), not in figures, not in text; label states in words
   ("cut", "fails", "wrong way"). Do not use a tick/cross pair in a figure.
